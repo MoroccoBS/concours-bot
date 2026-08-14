@@ -1,0 +1,948 @@
+{
+  "sourceFile": "CNC Rabat - Commun 2025.pdf",
+  "language": "fr",
+  "questions": [
+    {
+      "number": 1,
+      "text": "Selon la loi-cadre n° 06-22, la refonte du système national de santé est basée sur 8 principes directeurs, parmi lesquels :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La bonne gouvernance"
+        },
+        {
+          "letter": "B",
+          "text": "l’engagement et la responsabilisation de certains acteurs"
+        },
+        {
+          "letter": "C",
+          "text": "La mutualisation des ressources"
+        },
+        {
+          "letter": "D",
+          "text": "La gestion axée sur les résultats et la reddition des comptes"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 2,
+      "text": "L’État prend les mesures nécessaires pour la mise en œuvre de ses engagements dans le domaine de la santé, notamment ceux relatifs :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A la garantie de la protection de l’intégrité physique et morale des personnes"
+        },
+        {
+          "letter": "B",
+          "text": "A la promotion de la santé"
+        },
+        {
+          "letter": "C",
+          "text": "La contribution des organisations professionnelles dans la lutte contre la stigmatisation"
+        },
+        {
+          "letter": "D",
+          "text": "A la lutte contre certaines formes de discrimination ou de stigmatisation"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 3,
+      "text": "La loi-cadre n° 06-22 prévoit d’assurer l’amélioration continue de la qualité et de la sécurité des soins, en instituant :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Un système d’accréditation qui vise à porter une évaluation objective de la qualité des prestations des établissements de santé"
+        },
+        {
+          "letter": "B",
+          "text": "Un système d’accréditation des établissements de santé"
+        },
+        {
+          "letter": "C",
+          "text": "Un système d’accréditation des établissements de santé sur la base d’indicateurs, de critères et de référentiels nationaux établis par la Haute Autorité de la Santé"
+        },
+        {
+          "letter": "D",
+          "text": "Toutes les réponses sont justes"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 4,
+      "text": "Selon la loi 06-22 et dans le volet pharmaceutique, l’État prévoit :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "l’encouragement du développement de la recherche dans le domaine des médicaments génériques"
+        },
+        {
+          "letter": "B",
+          "text": "Le renforcement du développement d’une industrie pharmaceutique locale"
+        },
+        {
+          "letter": "C",
+          "text": "La diminution des budgets alloués à l’acquisition de certains médicaments"
+        },
+        {
+          "letter": "D",
+          "text": "D’assurer la qualité et la disponibilité du sang et ses dérivés"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 5,
+      "text": "Les Groupements Sanitaires Territoriaux (GST), selon la loi 06-22 :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Sont des Services Publics Gérés de Manière Autonome"
+        },
+        {
+          "letter": "B",
+          "text": "Sont des établissements publics dotés de la personnalité morale et de l’autonomie financière"
+        },
+        {
+          "letter": "C",
+          "text": "Sont composés des établissements sanitaires relevant du secteur public et privé"
+        },
+        {
+          "letter": "D",
+          "text": "Ont pour mission la mise en œuvre de la politique de l’État dans le domaine de la santé au niveau régional"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 6,
+      "text": "Selon la loi 07-22, la HAS (haute autorité de la santé) aura comme mission :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "L’évaluation périodique des médicaments et des produits de santé"
+        },
+        {
+          "letter": "B",
+          "text": "La gestion administrative des services et institutions de la santé publique et privée"
+        },
+        {
+          "letter": "C",
+          "text": "L’élaboration de la carte sanitaire régionale"
+        },
+        {
+          "letter": "D",
+          "text": "Le suivi, l’analyse des données épidémiologiques"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 7,
+      "text": "Dans la loi n° 08-22, parmi les missions des GST dans le domaine de l’offre de soins, on cite :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Elaboration et mise à jour de la carte sanitaire régionale"
+        },
+        {
+          "letter": "B",
+          "text": "Garantir la formation continue au profit des professionnels de la santé"
+        },
+        {
+          "letter": "C",
+          "text": "Elaboration du Schéma Régional de l’offre de soins selon les spécificités de chaque région"
+        },
+        {
+          "letter": "D",
+          "text": "Elaboration et mise en œuvre du Programme Médical Régional"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 9,
+      "text": "Quel régime couvre les salariés du secteur privé au Maroc ?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "RAMED"
+        },
+        {
+          "letter": "B",
+          "text": "CNSS"
+        },
+        {
+          "letter": "C",
+          "text": "CNOPS"
+        },
+        {
+          "letter": "D",
+          "text": "Assurance privée obligatoire"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 10,
+      "text": "Quel pourcentage approximatif du PIB est consacré au secteur de la santé au Maroc (2023) ?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2-3 %"
+        },
+        {
+          "letter": "B",
+          "text": "5-6 %"
+        },
+        {
+          "letter": "C",
+          "text": "10-12 %"
+        },
+        {
+          "letter": "D",
+          "text": "Plus de 15 %"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 11,
+      "text": "La loi-cadre 08-22 relative au système national de santé a été promulguée en quelle année ?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2018"
+        },
+        {
+          "letter": "B",
+          "text": "2020"
+        },
+        {
+          "letter": "C",
+          "text": "2022"
+        },
+        {
+          "letter": "D",
+          "text": "2023"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 12,
+      "text": "La loi 08-22 vise :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La réforme hospitalière uniquement"
+        },
+        {
+          "letter": "B",
+          "text": "Le renforcement de la gouvernance du système de santé"
+        },
+        {
+          "letter": "C",
+          "text": "La mise en œuvre des actions visant la promotion, la prévention et la sécurité sanitaire"
+        },
+        {
+          "letter": "D",
+          "text": "La réduction du budget de la santé"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 13,
+      "text": "Le premier pilier de la réforme prévu par la loi 08-22 est :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La gouvernance hospitalière"
+        },
+        {
+          "letter": "B",
+          "text": "La bonne gouvernance"
+        },
+        {
+          "letter": "C",
+          "text": "La régionalisation sanitaire avancée"
+        },
+        {
+          "letter": "D",
+          "text": "La formation des ressources humaines"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 14,
+      "text": "La régionalisation sanitaire avancée implique :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La centralisation des décisions au ministère"
+        },
+        {
+          "letter": "B",
+          "text": "Le transfert des compétences de gestion au niveau territorial"
+        },
+        {
+          "letter": "C",
+          "text": "Le renforcement des compétences des CHU"
+        },
+        {
+          "letter": "D",
+          "text": "Le financement privé exclusif"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 15,
+      "text": "La Constitution marocaine de 2011 reconnaît le droit à :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "L’éducation seulement"
+        },
+        {
+          "letter": "B",
+          "text": "La santé comme droit fondamental"
+        },
+        {
+          "letter": "C",
+          "text": "L’emploi uniquement"
+        },
+        {
+          "letter": "D",
+          "text": "Aucune des réponses"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 16,
+      "text": "Le financement de la santé publique au Maroc provient principalement de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "L’impôt et les cotisations sociales"
+        },
+        {
+          "letter": "B",
+          "text": "Les dons internationaux exclusivement"
+        },
+        {
+          "letter": "C",
+          "text": "La privatisation des hôpitaux"
+        },
+        {
+          "letter": "D",
+          "text": "Les ONG"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 17,
+      "text": "Le programme national d’immunisation au Maroc a permis :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "L’éradication de la poliomyélite"
+        },
+        {
+          "letter": "B",
+          "text": "Une augmentation légère de la mortalité infantile"
+        },
+        {
+          "letter": "C",
+          "text": "La disparition du paludisme"
+        },
+        {
+          "letter": "D",
+          "text": "La protection contre les maladies graves"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 18,
+      "text": "l’espérance de vie à la naissance au Maroc en 2022 est d’environ :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "69 ans"
+        },
+        {
+          "letter": "B",
+          "text": "67 ans"
+        },
+        {
+          "letter": "C",
+          "text": "75 ans"
+        },
+        {
+          "letter": "D",
+          "text": "74 ans"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 19,
+      "text": "La principale cause de mortalité au Maroc est :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Les maladies infectieuses"
+        },
+        {
+          "letter": "B",
+          "text": "Les maladies cardiovasculaires"
+        },
+        {
+          "letter": "C",
+          "text": "Les accidents de la route"
+        },
+        {
+          "letter": "D",
+          "text": "Les cancers"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 20,
+      "text": "Le taux de dépenses de santé par rapport au PIB au Maroc se situe autour de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "6,6%"
+        },
+        {
+          "letter": "B",
+          "text": "5,3 %"
+        },
+        {
+          "letter": "C",
+          "text": "7,2 %"
+        },
+        {
+          "letter": "D",
+          "text": "9%"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 21,
+      "text": "Selon l'oms, le seuil minimum recommandé de densité médicale (médecins/10000 habitants) est de 25. Au Maroc, ce chiffre est d'environ :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "8,3"
+        },
+        {
+          "letter": "B",
+          "text": "7,6"
+        },
+        {
+          "letter": "C",
+          "text": "9"
+        },
+        {
+          "letter": "D",
+          "text": "12"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 22,
+      "text": "La répartition géographique du personnel de santé au Maroc est marquée par :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Une concentration égale en zones rurales et urbaines"
+        },
+        {
+          "letter": "B",
+          "text": "Une concentration en zones urbaines et côtières"
+        },
+        {
+          "letter": "C",
+          "text": "Une distribution homogène"
+        },
+        {
+          "letter": "D",
+          "text": "Une forte présence dans les zones urbaines"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 23,
+      "text": "La stratégie de lutte contre le cancer au Maroc a été lancée officiellement en :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2005"
+        },
+        {
+          "letter": "B",
+          "text": "2008"
+        },
+        {
+          "letter": "C",
+          "text": "2010"
+        },
+        {
+          "letter": "D",
+          "text": "2015"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 24,
+      "text": "Le système de santé marocain souffre particulièrement de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La faible densité d'infirmiers par rapport aux médecins"
+        },
+        {
+          "letter": "B",
+          "text": "La faible densité de médecins par rapport aux infirmiers"
+        },
+        {
+          "letter": "C",
+          "text": "Une surproduction de spécialistes"
+        },
+        {
+          "letter": "D",
+          "text": "Une absence de formation paramédicale"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 25,
+      "text": "Les fondements de l'éthique :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Le droit"
+        },
+        {
+          "letter": "B",
+          "text": "Le devoir"
+        },
+        {
+          "letter": "C",
+          "text": "La responsabilité"
+        },
+        {
+          "letter": "D",
+          "text": "La sanction"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 26,
+      "text": "Parmi ces sources lequel ne constitue pas une source de droit marocain :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La jurisprudence"
+        },
+        {
+          "letter": "B",
+          "text": "La constitution"
+        },
+        {
+          "letter": "C",
+          "text": "Les lois et règlement"
+        },
+        {
+          "letter": "D",
+          "text": "Le droit international"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 27,
+      "text": "L'importation et la fabrication des médicaments au Maroc nécessitent :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Une simple déclaration à la douane"
+        },
+        {
+          "letter": "B",
+          "text": "Une autorisation de mise sur le marché (AMM)"
+        },
+        {
+          "letter": "C",
+          "text": "Un document livré par l'agence marocaine de médicament et de produit de santé"
+        },
+        {
+          "letter": "D",
+          "text": "Une validation du ministère du Commerce"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 28,
+      "text": "Cochez les intrus parmi ces divisions :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Division d'approvisionnement"
+        },
+        {
+          "letter": "B",
+          "text": "Division de parc auto"
+        },
+        {
+          "letter": "C",
+          "text": "Division de la population"
+        },
+        {
+          "letter": "D",
+          "text": "Division des hôpitaux et soins ambulatoires"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 29,
+      "text": "La transition épidémiologique au Maroc est caractérisée par :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Une domination des maladies infectieuses"
+        },
+        {
+          "letter": "B",
+          "text": "Une augmentation des maladies chroniques non transmissibles"
+        },
+        {
+          "letter": "C",
+          "text": "Une stabilité des causes de mortalité"
+        },
+        {
+          "letter": "D",
+          "text": "La disparition des maladies cardiovasculaires"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 30,
+      "text": "L'incidence du cancer le plus fréquent au Maroc chez la femme est :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Cancer colorectal"
+        },
+        {
+          "letter": "B",
+          "text": "Cancer du sein"
+        },
+        {
+          "letter": "C",
+          "text": "Cancer du col de l'utérus"
+        },
+        {
+          "letter": "D",
+          "text": "Cancer gastrique"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 31,
+      "text": "L'obésité chez les femmes marocaines touche environ :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "20 %"
+        },
+        {
+          "letter": "B",
+          "text": "27 %"
+        },
+        {
+          "letter": "C",
+          "text": "29 %"
+        },
+        {
+          "letter": "D",
+          "text": "32 %"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 32,
+      "text": "La prévalence de l'hypertension artérielle chez l'adulte marocain de 20 ans et plus est proche de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "5 %"
+        },
+        {
+          "letter": "B",
+          "text": "10 %"
+        },
+        {
+          "letter": "C",
+          "text": "20 %"
+        },
+        {
+          "letter": "D",
+          "text": "30 %"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 33,
+      "text": "La surveillance sentinelle au Maroc concerne principalement :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Les maladies émergentes"
+        },
+        {
+          "letter": "B",
+          "text": "Les cancers"
+        },
+        {
+          "letter": "C",
+          "text": "Les accidents de la route"
+        },
+        {
+          "letter": "D",
+          "text": "Les maladies sexuellement transmissibles"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 34,
+      "text": "Les délégations provinciales de la santé et de la protection sociale relèvent :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Des communes"
+        },
+        {
+          "letter": "B",
+          "text": "Des directions régionales de la santé et de la protection sociale"
+        },
+        {
+          "letter": "C",
+          "text": "Des hôpitaux provinciaux"
+        },
+        {
+          "letter": "D",
+          "text": "Du CHU"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 35,
+      "text": "Un CHU est rattaché administrativement :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "À la commune"
+        },
+        {
+          "letter": "B",
+          "text": "Directement au Ministère de la Santé et de la protection sociale"
+        },
+        {
+          "letter": "C",
+          "text": "Au Ministère de l'intérieur"
+        },
+        {
+          "letter": "D",
+          "text": "Aux universités uniquement"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 36,
+      "text": "Les délégations provinciales de santé ont pour mission :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Le contrôle des universités"
+        },
+        {
+          "letter": "B",
+          "text": "La mise en œuvre des programmes de santé au niveau local"
+        },
+        {
+          "letter": "C",
+          "text": "L'importation de médicaments pour les hôpitaux"
+        },
+        {
+          "letter": "D",
+          "text": "Surveillance et veille sanitaire"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 37,
+      "text": "La direction régionale de la santé et de la protection sociale se compose de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "8 services et 2 unités"
+        },
+        {
+          "letter": "B",
+          "text": "4 services et 4 unités"
+        },
+        {
+          "letter": "C",
+          "text": "6 services et 3 unités"
+        },
+        {
+          "letter": "D",
+          "text": "6 services et 2 unités"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "reviewNotes": [
+        "Corrected 'sévices' to 'services' in option B based on context"
+      ]
+    },
+    {
+      "number": 38,
+      "text": "Le niveau tertiaire des soins est assuré principalement par :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Les CHU et certains hôpitaux spécialisés"
+        },
+        {
+          "letter": "B",
+          "text": "Les centres de santé ruraux"
+        },
+        {
+          "letter": "C",
+          "text": "Les hôpitaux provinciaux"
+        },
+        {
+          "letter": "D",
+          "text": "Les dispensaires communaux"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 39,
+      "text": "Le rôle de la Direction régionale de santé et de la protection sociale comprend :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La planification, le suivi et l'évaluation des programmes régionaux"
+        },
+        {
+          "letter": "B",
+          "text": "La gestion du fonctionnement du CHU"
+        },
+        {
+          "letter": "C",
+          "text": "La fixation du prix des médicaments"
+        },
+        {
+          "letter": "D",
+          "text": "L'inspection des pharmacies privées"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    },
+    {
+      "number": 40,
+      "text": "l'objectif principal de la régionalisation sanitaire avancée est :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Centraliser toutes les décisions à la ville chef-lieu"
+        },
+        {
+          "letter": "B",
+          "text": "Réduire les inégalités d'accès aux soins entre régions"
+        },
+        {
+          "letter": "C",
+          "text": "Supprimer les hôpitaux locaux"
+        },
+        {
+          "letter": "D",
+          "text": "Privatiser la santé publique"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false
+    }
+  ],
+  "examTitle": "Region Rabat 2025 - Commun",
+  "specialty": "Infirmier Polyvalent",
+  "year": 2025
+}

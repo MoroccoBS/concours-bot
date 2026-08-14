@@ -52,24 +52,32 @@ export async function doReveal(
   const revealEmbed = buildRevealEmbed(poll, userNames);
   await message.edit({ embeds: [revealEmbed], components: [] });
 
-  // Update concours scores
+  await recordConcoursScores(poll);
+
+  return true;
+}
+
+export async function recordConcoursScores(
+  poll: NonNullable<ReturnType<typeof pollStore.get>>,
+) {
   if (poll.bankId && poll.correctAnswers?.length) {
+    const answerKey = poll.correctAnswers.join("");
+    if (poll.scoresRecordedFor === answerKey) return;
+
     try {
       await Promise.all(
         [...poll.votes.entries()].map(([userId, letters]) =>
           concoursScoreStore.addResult(
-            channelId,
+            poll.channelId,
             poll.bankId!,
             userId,
             calculateRelativeScore(letters, poll.correctAnswers!),
           ),
         ),
       );
+      poll.scoresRecordedFor = answerKey;
     } catch (error) {
       console.error("Failed to update concours scores:", error);
     }
   }
-
-  pollStore.delete(channelId);
-  return true;
 }

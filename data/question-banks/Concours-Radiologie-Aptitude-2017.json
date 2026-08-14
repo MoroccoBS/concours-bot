@@ -182,6 +182,7 @@
       "confidence": 1,
       "needsReview": false,
       "pageStart": 1,
+      "correctAnswers": ["A", "B", "C", "D"],
       "reviewNotes": []
     },
     {

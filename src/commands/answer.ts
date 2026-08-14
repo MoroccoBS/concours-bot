@@ -3,6 +3,8 @@ import {
   SlashCommandBuilder,
 } from "discord.js";
 import { pollStore } from "../store/pollStore";
+import { buildRevealEmbed } from "../utils/embeds";
+import { recordConcoursScores } from "../utils/reveal";
 import { parseAnswerLetters } from "../utils/scoring";
 
 export const answerCommand = {
@@ -23,15 +25,8 @@ export const answerCommand = {
 
     if (!poll) {
       await interaction.reply({
-        content: "❌ Aucun QCM actif dans ce salon.",
-        flags: ["Ephemeral"],
-      });
-      return;
-    }
-
-    if (poll.revealed) {
-      await interaction.reply({
-        content: "⏰ Ce QCM a déjà été corrigé.",
+        content:
+          "❌ Aucun QCM trouvé dans ce salon. Poste une question avec `/concours next` ou `/qcm` d'abord.",
         flags: ["Ephemeral"],
       });
       return;
@@ -52,6 +47,50 @@ export const answerCommand = {
 
     poll.correctAnswers = answers;
     pollStore.set(interaction.channelId, poll);
+
+    if (poll.revealed) {
+      await interaction.deferReply({ flags: ["Ephemeral"] });
+
+      const channel = await interaction.client.channels
+        .fetch(interaction.channelId)
+        .catch(() => null);
+      if (!channel?.isTextBased() || !("messages" in channel)) {
+        await interaction.editReply(
+          "❌ Correction enregistrée, mais impossible de retrouver le salon pour éditer le résultat.",
+        );
+        return;
+      }
+
+      const message = await channel.messages
+        .fetch(poll.messageId)
+        .catch((): null => null);
+      if (!message) {
+        await interaction.editReply(
+          "❌ Correction enregistrée, mais impossible de retrouver le message du QCM.",
+        );
+        return;
+      }
+
+      const userNames = new Map<string, string>();
+      for (const userId of poll.votes.keys()) {
+        const member =
+          "guild" in channel
+            ? await channel.guild.members.fetch(userId).catch((): null => null)
+            : null;
+        userNames.set(userId, member?.displayName ?? `<@${userId}>`);
+      }
+
+      await message.edit({
+        embeds: [buildRevealEmbed(poll, userNames)],
+        components: [],
+      });
+      await recordConcoursScores(poll);
+
+      await interaction.editReply(
+        `✅ Correction ajoutée au résultat : **${answers.join(" + ")}**.`,
+      );
+      return;
+    }
 
     await interaction.reply({
       content: `✅ Correction enregistrée pour **${poll.question}** : **${answers.join(" + ")}**. Elle sera utilisée en priorité au prochain \`/reveal\`.`,

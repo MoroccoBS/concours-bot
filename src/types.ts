@@ -16,6 +16,7 @@ export interface Poll {
   revealed: boolean;
   questionNumber?: number;
   bankId?: string;
+  scoresRecordedFor?: string;
 }
 
 export interface QuestionBankOption {

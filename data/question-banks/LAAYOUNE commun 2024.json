@@ -1,0 +1,1984 @@
+{
+  "sourceFile": "LAAYOUNE commun 2024.pdf",
+  "language": "fr",
+  "questions": [
+    {
+      "number": 1,
+      "text": "Selon le projet de loi-cadre 06-22, l'autonomisation des hôpitaux dans le nouveau cadre du GST consiste à :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La refonte du model de financement et de l'organisation des soins"
+        },
+        {
+          "letter": "B",
+          "text": "Consolider l'ancrage des hôpitaux dans l'écosystème politico-économique, social et culturel"
+        },
+        {
+          "letter": "C",
+          "text": "Piloter l'action territoriale en matière de santé"
+        },
+        {
+          "letter": "D",
+          "text": "Passer d'une structure administrative ayant une fonction sociale de l'état à une entité économique consacrée à sa performance"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "D"
+      ]
+    },
+    {
+      "number": 2,
+      "text": "Parmi les piliers du système de santé, on cite :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Les technologies médicales"
+        },
+        {
+          "letter": "B",
+          "text": "La pertinence"
+        },
+        {
+          "letter": "C",
+          "text": "L'accessibilité"
+        },
+        {
+          "letter": "D",
+          "text": "Le système de financement"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "number": 3,
+      "text": "Le pilier 1 du plan de santé 2025 vise à :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Organiser l'offre de soins nationale"
+        },
+        {
+          "letter": "B",
+          "text": "Réviser l'organisation du secteur public de la santé"
+        },
+        {
+          "letter": "C",
+          "text": "Développer le réseau hospitalier public"
+        },
+        {
+          "letter": "D",
+          "text": "Consolider les programmes de la santé de la mère et de l'enfant"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A"
+      ]
+    },
+    {
+      "number": 4,
+      "text": "En vue de favoriser la répartition équitable de l'offre de soins à travers le territoire national, le projet de loi-cadre 06-22 vise à :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La création d'un système d'homologation des établissements de santé"
+        },
+        {
+          "letter": "B",
+          "text": "La réhabilitation des structures sanitaires primaires"
+        },
+        {
+          "letter": "C",
+          "text": "La mise à niveau des cliniques privés"
+        },
+        {
+          "letter": "D",
+          "text": "L'instauration de l'obligation de respect du parcours de soins"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "D"
+      ]
+    },
+    {
+      "number": 5,
+      "text": "Les objectifs d'un système de santé :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Améliorer la santé de la population"
+        },
+        {
+          "letter": "B",
+          "text": "Améliorer l'efficience"
+        },
+        {
+          "letter": "C",
+          "text": "Assurer l'accès équitable et rationnel aux médicaments essentiels, vaccins et technologie"
+        },
+        {
+          "letter": "D",
+          "text": "Répondre aux attentes de la population"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "number": 6,
+      "text": "La loi 08-22 est relatif à la création de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Haute autorité de santé"
+        },
+        {
+          "letter": "B",
+          "text": "Groupement sanitaire territorial"
+        },
+        {
+          "letter": "C",
+          "text": "Agence marocaine du sang et de ses dérives"
+        },
+        {
+          "letter": "D",
+          "text": "Agence marocaine des médicaments et des produits de santé"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B"
+      ]
+    },
+    {
+      "number": 7,
+      "text": "Un soin efficace se caractérise par :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La continuité"
+        },
+        {
+          "letter": "B",
+          "text": "La globalité"
+        },
+        {
+          "letter": "C",
+          "text": "L'intégration"
+        },
+        {
+          "letter": "D",
+          "text": "L'efficience"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "number": 8,
+      "text": "Pour la veille de l'application des textes législatifs et réglementaires, les GST seront sous la tutelle du :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ministère de la santé et de protection sociale"
+        },
+        {
+          "letter": "B",
+          "text": "Conseil de la région relevant du territoire du groupement"
+        },
+        {
+          "letter": "C",
+          "text": "Wilaya de la région relevant du territoire du groupement"
+        },
+        {
+          "letter": "D",
+          "text": "Ministère de l'intérieur"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A"
+      ]
+    },
+    {
+      "number": 9,
+      "text": "Les GST englobent tous les établissements publics sanitaires sous son influence à l'exception des :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Les établissements publics soumis à des textes législatifs et réglementaires spéciaux"
+        },
+        {
+          "letter": "B",
+          "text": "Les établissements sanitaires des FAR"
+        },
+        {
+          "letter": "C",
+          "text": "Les BCH"
+        },
+        {
+          "letter": "D",
+          "text": "Les hôpitaux et cliniques privés à but non lucratif"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "number": 10,
+      "text": "Les directions du ministère de la santé et de la protection sociale sont en nombre de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "06"
+        },
+        {
+          "letter": "B",
+          "text": "08"
+        },
+        {
+          "letter": "C",
+          "text": "10"
+        },
+        {
+          "letter": "D",
+          "text": "12"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": true,
+      "correctAnswers": null
+    },
+    {
+      "number": 11,
+      "text": "Le réseau intégré des soins d'urgences médicales (RISUM) est organisé en trois niveaux qui sont :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Les urgences médicales de proximité"
+        },
+        {
+          "letter": "B",
+          "text": "Les urgences médico-hospitalières de proximité"
+        },
+        {
+          "letter": "C",
+          "text": "Les urgences médico-hospitalières de base"
+        },
+        {
+          "letter": "D",
+          "text": "Les urgences médico-hospitalières complètes"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 12,
+      "text": "Le secteur étatique de santé comprend :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Le réseau hospitalier public"
+        },
+        {
+          "letter": "B",
+          "text": "Les hôpitaux des soins des ligues et fondations"
+        },
+        {
+          "letter": "C",
+          "text": "Les services de santé des FAR"
+        },
+        {
+          "letter": "D",
+          "text": "Les officines"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "number": 13,
+      "text": "Les missions du GST sont au nombre de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4"
+        },
+        {
+          "letter": "B",
+          "text": "5"
+        },
+        {
+          "letter": "C",
+          "text": "6"
+        },
+        {
+          "letter": "D",
+          "text": "7"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C"
+      ]
+    },
+    {
+      "number": 14,
+      "text": "Une augmentation significative et inhabituelle de la fréquence d'une maladie dans le temps et l'espace est une :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Endémie"
+        },
+        {
+          "letter": "B",
+          "text": "Epidémie"
+        },
+        {
+          "letter": "C",
+          "text": "Pandémie"
+        },
+        {
+          "letter": "D",
+          "text": "Aucune réponse n'est juste"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B"
+      ]
+    },
+    {
+      "number": 15,
+      "text": "La prévention primaire :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La seule vraie prévention"
+        },
+        {
+          "letter": "B",
+          "text": "Cherche à empêcher une atteinte à la santé"
+        },
+        {
+          "letter": "C",
+          "text": "Cherche à maintenir une situation d'équilibre"
+        },
+        {
+          "letter": "D",
+          "text": "Anticipe les risques de mal-être"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B"
+      ]
+    },
+    {
+      "number": 16,
+      "text": "La prévention secondaire sert à :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Réduire la durée d'une maladie"
+        },
+        {
+          "letter": "B",
+          "text": "Réduire l'incidence d'une maladie"
+        },
+        {
+          "letter": "C",
+          "text": "Réduire la prévalence d'une maladie"
+        },
+        {
+          "letter": "D",
+          "text": "Réduire les séquelles d'une maladie"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A"
+      ]
+    },
+    {
+      "number": 17,
+      "text": "Les indicateurs de santé sont nécessaires pour :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Prévenir les maladies"
+        },
+        {
+          "letter": "B",
+          "text": "Planifier la santé"
+        },
+        {
+          "letter": "C",
+          "text": "Connaitre l'état de la population à un temps donné"
+        },
+        {
+          "letter": "D",
+          "text": "Aucune réponse n'est juste"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C"
+      ]
+    },
+    {
+      "number": 18,
+      "text": "ODD signifie :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Organisation du développement durable"
+        },
+        {
+          "letter": "B",
+          "text": "Organisation durable du développement"
+        },
+        {
+          "letter": "C",
+          "text": "Objectif du développement durable"
+        },
+        {
+          "letter": "D",
+          "text": "Objectif de découverte durable"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C"
+      ]
+    },
+    {
+      "number": 19,
+      "text": "La couverture de la protection sociale est l'une des cibles de l'ODD n° :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "01"
+        },
+        {
+          "letter": "B",
+          "text": "02"
+        },
+        {
+          "letter": "C",
+          "text": "03"
+        },
+        {
+          "letter": "D",
+          "text": "04"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": true,
+      "correctAnswers": null
+    },
+    {
+      "number": 20,
+      "text": "L'objectif de l'économie de santé est :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Diminuer les dépenses"
+        },
+        {
+          "letter": "B",
+          "text": "Faire des économies"
+        },
+        {
+          "letter": "C",
+          "text": "Rechercher une meilleure utilisation des ressources"
+        },
+        {
+          "letter": "D",
+          "text": "Contrôler les agents économiques"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C"
+      ]
+    },
+    {
+      "number": 21,
+      "text": "Les missions d'un hôpital sont :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La prévention"
+        },
+        {
+          "letter": "B",
+          "text": "La formation"
+        },
+        {
+          "letter": "C",
+          "text": "La continuité des soins"
+        },
+        {
+          "letter": "D",
+          "text": "L'éducation pour la santé"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 22,
+      "text": "Parmi les ODD qui concerne la santé on retrouve :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Réduire la mortalité infantile"
+        },
+        {
+          "letter": "B",
+          "text": "Améliorer la santé maternelle"
+        },
+        {
+          "letter": "C",
+          "text": "Réaliser l'éducation primaire universelle"
+        },
+        {
+          "letter": "D",
+          "text": "Assurer un environnement durable"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "number": 23,
+      "text": "On entend par prestations d'hôpital de jour :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Les prestations de soins de santé primaires qui peuvent être rendues dans la journée"
+        },
+        {
+          "letter": "B",
+          "text": "Les prestations de soins et services hospitaliers qui peuvent être rendues 24/24"
+        },
+        {
+          "letter": "C",
+          "text": "Les prestations de soins et services hospitaliers qui peuvent être rendues dans la journée sans hébergement"
+        },
+        {
+          "letter": "D",
+          "text": "Les prestations de soins et services hospitaliers qui peuvent être rendues dans la journée avec hébergement"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C"
+      ]
+    },
+    {
+      "number": 24,
+      "text": "L'assurance maladie est un système de financement des soins basé sur :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La solidarité nationale"
+        },
+        {
+          "letter": "B",
+          "text": "L'assistance sociale"
+        },
+        {
+          "letter": "C",
+          "text": "Les contributions des bénéficiaires"
+        },
+        {
+          "letter": "D",
+          "text": "Toutes les réponses sont correctes"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "number": 25,
+      "text": "Quelle est la date cible pour atteindre les ODD ?",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2020"
+        },
+        {
+          "letter": "B",
+          "text": "2025"
+        },
+        {
+          "letter": "C",
+          "text": "2030"
+        },
+        {
+          "letter": "D",
+          "text": "2035"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C"
+      ]
+    },
+    {
+      "number": 26,
+      "text": "Les unités du SRES comprennent :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Unité de coordination des réseaux de soins"
+        },
+        {
+          "letter": "B",
+          "text": "Unité de gestion des ressources humaines"
+        },
+        {
+          "letter": "C",
+          "text": "Unité de la pharmacie"
+        },
+        {
+          "letter": "D",
+          "text": "Unité de planification, suivi et évaluation des actions et programmes de santé"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "number": 27,
+      "text": "Un centre de santé rural du 2ème niveau offre :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Les soins de consultation de médecine générale"
+        },
+        {
+          "letter": "B",
+          "text": "Les soins obstétricaux d'urgence de base"
+        },
+        {
+          "letter": "C",
+          "text": "Les examens d'échographie obstétricale"
+        },
+        {
+          "letter": "D",
+          "text": "Les soins de consultation de gynécologie"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "number": 28,
+      "text": "Le SROS est établi chaque :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "2 ans"
+        },
+        {
+          "letter": "B",
+          "text": "3 ans"
+        },
+        {
+          "letter": "C",
+          "text": "4 ans"
+        },
+        {
+          "letter": "D",
+          "text": "5 ans"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "D"
+      ]
+    },
+    {
+      "number": 29,
+      "text": "Taux brut de mortalité au Maroc en 2022-2023 (par mille habitants) :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "4,4"
+        },
+        {
+          "letter": "B",
+          "text": "5,1"
+        },
+        {
+          "letter": "C",
+          "text": "5,4"
+        },
+        {
+          "letter": "D",
+          "text": "6,1"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B"
+      ]
+    },
+    {
+      "number": 30,
+      "text": "Le slogan de la journée mondiale de la santé qui est en 7 avril 2024 est :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "« Un avenir en bonne santé »"
+        },
+        {
+          "letter": "B",
+          "text": "« Santé pour tous »"
+        },
+        {
+          "letter": "C",
+          "text": "« Pour une vie saine »"
+        },
+        {
+          "letter": "D",
+          "text": "« Notre santé, nos droits »"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "D"
+      ]
+    },
+    {
+      "number": 31,
+      "text": "Selon la définition de l'OMS, la qualité, c'est délivrer à chaque patient l'assortiment des actes diagnostiques et thérapeutiques assurant une plus grande satisfaction en termes de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Contrats humains"
+        },
+        {
+          "letter": "B",
+          "text": "Procédures"
+        },
+        {
+          "letter": "C",
+          "text": "Résultats"
+        },
+        {
+          "letter": "D",
+          "text": "Toutes les propositions sont justes"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "D"
+      ]
+    },
+    {
+      "number": 32,
+      "text": "Les principes de la sécurité sanitaire sont :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Principe de précaution"
+        },
+        {
+          "letter": "B",
+          "text": "Principe de transparence"
+        },
+        {
+          "letter": "C",
+          "text": "Principe de dépendance"
+        },
+        {
+          "letter": "D",
+          "text": "Principe d'évaluation"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "D"
+      ]
+    },
+    {
+      "number": 33,
+      "text": "Le parcours de soins coordonnés :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Organisation horizontale hiérarchisée de la prise en charge des patients"
+        },
+        {
+          "letter": "B",
+          "text": "Organisation horizontale de la prise en charge des patients à l'échelle nationale"
+        },
+        {
+          "letter": "C",
+          "text": "Organisation verticale dans l'offre de soins"
+        },
+        {
+          "letter": "D",
+          "text": "Organisation non hiérarchisée et horizontale de la prise en charge des patients"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "D"
+      ]
+    },
+    {
+      "number": 34,
+      "text": "La planification en santé permet de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Rationaliser l'usage de l'ensemble des ressources disponibles pour la santé"
+        },
+        {
+          "letter": "B",
+          "text": "Recueillir l'adhésion des acteurs"
+        },
+        {
+          "letter": "C",
+          "text": "Aligner les priorités nationales sur les besoins réels de la population en matière de santé"
+        },
+        {
+          "letter": "D",
+          "text": "Vérifier que les objectifs des programmes ont été atteints"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 35,
+      "text": "L'année 2020 est considérée par l'OMS comme « année internationale » :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Des infirmiers"
+        },
+        {
+          "letter": "B",
+          "text": "Des sages-femmes"
+        },
+        {
+          "letter": "C",
+          "text": "Des sages-femmes et des infirmiers"
+        },
+        {
+          "letter": "D",
+          "text": "Des professionnels de santé"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C"
+      ]
+    },
+    {
+      "number": 36,
+      "text": "Le personnel infirmier est le groupe le plus vaste dans le monde :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A environ 50% des professionnels de santé"
+        },
+        {
+          "letter": "B",
+          "text": "A environ 59% des professionnels de santé"
+        },
+        {
+          "letter": "C",
+          "text": "A environ 65% des professionnels de santé"
+        },
+        {
+          "letter": "D",
+          "text": "A environ 69% des professionnels de santé"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B"
+      ]
+    },
+    {
+      "number": 37,
+      "text": "Pour résorber la pénurie d'ici à 2030 dans tous les pays, selon l'OMS, le nombre total de diplômés en soins infirmiers devrait augmenter de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "8% par an en moyenne"
+        },
+        {
+          "letter": "B",
+          "text": "10% par an en moyenne"
+        },
+        {
+          "letter": "C",
+          "text": "15% par an en moyenne"
+        },
+        {
+          "letter": "D",
+          "text": "20% par an en moyenne"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A"
+      ]
+    },
+    {
+      "number": 38,
+      "text": "Selon l'OMS, les principes de soins de santé primaires sont :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La couverture universelle"
+        },
+        {
+          "letter": "B",
+          "text": "Des services centrés sur la personne"
+        },
+        {
+          "letter": "C",
+          "text": "Le leadership"
+        },
+        {
+          "letter": "D",
+          "text": "Des politiques publiques centrées sur la communauté"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 39,
+      "text": "La promotion de la maternité sans risque préconise :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "L'augmentation des taux de césarienne"
+        },
+        {
+          "letter": "B",
+          "text": "L'obligation du dépistage VIH chez les femmes enceintes"
+        },
+        {
+          "letter": "C",
+          "text": "L'instauration de la gratuité des examens biologiques des femmes enceintes"
+        },
+        {
+          "letter": "D",
+          "text": "La révision des supplémentations préventives des femmes enceintes en fer et en acide folique"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B"
+      ]
+    },
+    {
+      "number": 40,
+      "text": "Quels sont les attributions du GST :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La personnalité politique et l'autonomie administrative"
+        },
+        {
+          "letter": "B",
+          "text": "La personnalité morale et l'autonomie financière"
+        },
+        {
+          "letter": "C",
+          "text": "La subordination au gouvernement central et la tutelle financière"
+        },
+        {
+          "letter": "D",
+          "text": "Aucune proposition n'est juste"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B"
+      ]
+    },
+    {
+      "number": 41,
+      "text": "Le renforcement des programmes préventifs en faveur de l'enfant passe par :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Le renforcement de la disponibilité des vaccins"
+        },
+        {
+          "letter": "B",
+          "text": "L'évaluation et l'amélioration de la gestion de la chaîne de froid et des équipements"
+        },
+        {
+          "letter": "C",
+          "text": "Le suivi et l'évaluation de la mise en œuvre des stratégies nationales d'élimination et d'éradication des maladies cibles"
+        },
+        {
+          "letter": "D",
+          "text": "Toutes les réponses sont correctes"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C"
+      ]
+    },
+    {
+      "number": 42,
+      "text": "L'évaluation qualitative est une analyse de la qualité d'un acte de soins et de ses conséquences en termes de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Ressources consommées par le soin"
+        },
+        {
+          "letter": "B",
+          "text": "Recettes engendrées par le soin"
+        },
+        {
+          "letter": "C",
+          "text": "Efficacité du soin"
+        },
+        {
+          "letter": "D",
+          "text": "Résultat et satisfaction des patients"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "D"
+      ]
+    },
+    {
+      "number": 43,
+      "text": "Les caractéristiques d'un service de soins sont :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Décentralisation, efficience, accessibilité"
+        },
+        {
+          "letter": "B",
+          "text": "Décentralisation, permanence, polyvalence"
+        },
+        {
+          "letter": "C",
+          "text": "Décentralisation, polyvalence, proximité"
+        },
+        {
+          "letter": "D",
+          "text": "Efficacité, permanence, spécificité"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": true,
+      "correctAnswers": [
+        "A"
+      ]
+    },
+    {
+      "number": 44,
+      "text": "La transition dans le domaine de la santé au Maroc se caractérise par :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "L'augmentation de l'espérance de vie"
+        },
+        {
+          "letter": "B",
+          "text": "La croissance démographique"
+        },
+        {
+          "letter": "C",
+          "text": "La diminution du taux de fécondité"
+        },
+        {
+          "letter": "D",
+          "text": "L'émergence des maladies transmissibles"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C"
+      ]
+    },
+    {
+      "number": 45,
+      "text": "Le projet de loi n° 06-22 relatif au système national de santé est :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Un texte qui constitue une feuille de route globale pour la réforme du secteur de santé"
+        },
+        {
+          "letter": "B",
+          "text": "Reposant sur 4 piliers"
+        },
+        {
+          "letter": "C",
+          "text": "Dans la mesure de pouvoir accompagner le chantier de la généralisation de la protection sociale"
+        },
+        {
+          "letter": "D",
+          "text": "Toutes les propositions sont justes"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "D"
+      ]
+    },
+    {
+      "number": 46,
+      "text": "Parmi les indicateurs de l'état de santé, on cite :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Espérance de vie à la naissance"
+        },
+        {
+          "letter": "B",
+          "text": "Taux de mortalité maternelle"
+        },
+        {
+          "letter": "C",
+          "text": "Disponibilité des médicaments essentiels"
+        },
+        {
+          "letter": "D",
+          "text": "Taux d'accouchement en milieu surveillé"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A"
+      ]
+    },
+    {
+      "number": 47,
+      "text": "Les hôpitaux sont classés par catégorie selon :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La capacité d'accueil"
+        },
+        {
+          "letter": "B",
+          "text": "Les objectifs du projet d'établissement"
+        },
+        {
+          "letter": "C",
+          "text": "Le mode de gestion"
+        },
+        {
+          "letter": "D",
+          "text": "L'orientation technique ou spécialisée"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 48,
+      "text": "L'intérêt d'un plan de soins infirmiers est de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Identifier le patient"
+        },
+        {
+          "letter": "B",
+          "text": "Assurer la continuité des soins"
+        },
+        {
+          "letter": "C",
+          "text": "Assurer la traçabilité des soins"
+        },
+        {
+          "letter": "D",
+          "text": "Evaluer la qualité des soins"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 49,
+      "text": "Les bénéficiaires de l'A.M.O sont :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Les fonctionnaires"
+        },
+        {
+          "letter": "B",
+          "text": "Les étudiants"
+        },
+        {
+          "letter": "C",
+          "text": "Les salariés"
+        },
+        {
+          "letter": "D",
+          "text": "Les retraités"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 50,
+      "text": "Les instances prévues par la loi 34-09 pour améliorer la gouvernance du système de santé sont :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Le comité national de veille et de sécurité sanitaire"
+        },
+        {
+          "letter": "B",
+          "text": "Le comité national d'évaluation et d'accréditation"
+        },
+        {
+          "letter": "C",
+          "text": "Le comité national d'éthique et de recherche"
+        },
+        {
+          "letter": "D",
+          "text": "Des commissions régionales de l'offre de soins"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 51,
+      "text": "Selon le rapport santé en chiffre 2021 le nombre Habitants par lit hospitalier en secteur public est :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "275"
+        },
+        {
+          "letter": "B",
+          "text": "285"
+        },
+        {
+          "letter": "C",
+          "text": "375"
+        },
+        {
+          "letter": "D",
+          "text": "385"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C"
+      ]
+    },
+    {
+      "number": 52,
+      "text": "Les dimensions à considérer lors de la progression vers une couverture universelle sont :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La population"
+        },
+        {
+          "letter": "B",
+          "text": "Les services"
+        },
+        {
+          "letter": "C",
+          "text": "Les couts directs"
+        },
+        {
+          "letter": "D",
+          "text": "Les stratégies"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 53,
+      "text": "L'administration centrale du Ministère de la Santé et de la Protection Sociale comprend :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Le secrétariat général"
+        },
+        {
+          "letter": "B",
+          "text": "La direction des hôpitaux et des équipements"
+        },
+        {
+          "letter": "C",
+          "text": "La direction de la protection sociale des travailleurs"
+        },
+        {
+          "letter": "D",
+          "text": "La direction de l'approvisionnement en médicaments et en produits de santé"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A"
+      ]
+    },
+    {
+      "number": 54,
+      "text": "Les catégories des déterminants de la santé :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "L'environnement"
+        },
+        {
+          "letter": "B",
+          "text": "Le mode de vie"
+        },
+        {
+          "letter": "C",
+          "text": "La technologie médicale"
+        },
+        {
+          "letter": "D",
+          "text": "L'organisation des soins"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 55,
+      "text": "La Stratégie Nationale de la Santé Sexuelle et Reproductive 2021-2030 repose sur le principe d'inclusion qui vise :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Le développement des compétences de tous les intervenants"
+        },
+        {
+          "letter": "B",
+          "text": "La participation de la communauté et des autres intervenants"
+        },
+        {
+          "letter": "C",
+          "text": "La planification des services en faveur de l'intégration"
+        },
+        {
+          "letter": "D",
+          "text": "L'adaptation du système de suivi-évaluation"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "number": 56,
+      "text": "La Stratégie Nationale de la Santé Sexuelle et Reproductive 2021-2030 vise l'intégration de la santé sexuelle et reproductive au niveau :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Des politiques"
+        },
+        {
+          "letter": "B",
+          "text": "Des programmes"
+        },
+        {
+          "letter": "C",
+          "text": "Des services essentiels"
+        },
+        {
+          "letter": "D",
+          "text": "Toutes les propositions sont justes"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "D"
+      ]
+    },
+    {
+      "number": 57,
+      "text": "Les indicateurs utilisés au niveau du réseau hospitalier :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "D'activité"
+        },
+        {
+          "letter": "B",
+          "text": "De moyen"
+        },
+        {
+          "letter": "C",
+          "text": "De qualité de service"
+        },
+        {
+          "letter": "D",
+          "text": "De productivité ou d'efficience"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 58,
+      "text": "Les indicateurs d'activités :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Mesurent une production"
+        },
+        {
+          "letter": "B",
+          "text": "Mesurent la relation entre les ressources utilisées et le résultat obtenu"
+        },
+        {
+          "letter": "C",
+          "text": "Mesurent les prestations prodiguées aux usagers des services de santé"
+        },
+        {
+          "letter": "D",
+          "text": "Concernent les principaux moyens utilisés dans l'hôpital"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "D"
+      ]
+    },
+    {
+      "number": 59,
+      "text": "Les rôles essentiels d'un tableau de bord :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Stabilise l'information"
+        },
+        {
+          "letter": "B",
+          "text": "Maitrise le risque"
+        },
+        {
+          "letter": "C",
+          "text": "Réduit l'incertitude"
+        },
+        {
+          "letter": "D",
+          "text": "Facilite la communication"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 60,
+      "text": "L'évaluation des politiques en santé publique vise à :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Juger le succès d'une action"
+        },
+        {
+          "letter": "B",
+          "text": "Améliorer le processus de planification"
+        },
+        {
+          "letter": "C",
+          "text": "Juger l'échec d'une action"
+        },
+        {
+          "letter": "D",
+          "text": "Apporter des solutions"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 61,
+      "text": "L'offre de soins est partiellement conditionnée par",
+      "options": [
+        {
+          "letter": "A",
+          "text": "La demande des professionnels"
+        },
+        {
+          "letter": "B",
+          "text": "Les besoins des professionnels"
+        },
+        {
+          "letter": "C",
+          "text": "L'environnement historique et actuel"
+        },
+        {
+          "letter": "D",
+          "text": "Les besoins"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "D"
+      ]
+    },
+    {
+      "number": 62,
+      "text": "En 2016, le Ratio de mortalité maternelle au Maroc est de :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "78 pour 100.000 Naissances vivantes"
+        },
+        {
+          "letter": "B",
+          "text": "75,2 pour 100.000 Naissances vivantes"
+        },
+        {
+          "letter": "C",
+          "text": "72,6 pour 100.000 Naissances vivantes"
+        },
+        {
+          "letter": "D",
+          "text": "71,2 pour 100.000 Naissances vivantes"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C"
+      ]
+    },
+    {
+      "number": 63,
+      "text": "Les déterminants de la santé ou de la maladie sont des facteurs",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Biologiques"
+        },
+        {
+          "letter": "B",
+          "text": "Difficiles à être tous contrôlés par les systèmes de santé"
+        },
+        {
+          "letter": "C",
+          "text": "Lies à la politique générale d'un pays"
+        },
+        {
+          "letter": "D",
+          "text": "Ils en existent ceux d'ordre psychosocial"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 64,
+      "text": "Les objectifs de l'économie de santé sont :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Réduire les dépenses en santé"
+        },
+        {
+          "letter": "B",
+          "text": "Contrôler les agents économiques"
+        },
+        {
+          "letter": "C",
+          "text": "Optimiser l'utilisation ressources"
+        },
+        {
+          "letter": "D",
+          "text": "Proposer des solutions aux problèmes de financement de la santé"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 65,
+      "text": "Parmi les propositions suivantes, choisir les fonctions de l'hôpital",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Le développement professionnel"
+        },
+        {
+          "letter": "B",
+          "text": "L'appui au réseau de soins de santé primaires"
+        },
+        {
+          "letter": "C",
+          "text": "Le soin"
+        },
+        {
+          "letter": "D",
+          "text": "Diagnostic"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 66,
+      "text": "Les indicateurs utilisés au niveau du réseau hospitalier :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "D'activité"
+        },
+        {
+          "letter": "B",
+          "text": "De moyen"
+        },
+        {
+          "letter": "C",
+          "text": "De qualité de service"
+        },
+        {
+          "letter": "D",
+          "text": "De productivité ou d'efficience"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 67,
+      "text": "Le Schéma Régional de l'Offre de Soins (SROS) est :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "Un moyen d'organisation et de projection de l'offre de soins"
+        },
+        {
+          "letter": "B",
+          "text": "Un outil de planification et de régulation de l'offre de soins au niveau régional"
+        },
+        {
+          "letter": "C",
+          "text": "Basé sur une approche globale. Rationnelle, participative et équitable"
+        },
+        {
+          "letter": "D",
+          "text": "Elaboré par les services centraux du ministère de la santé et destiné aux régions"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B",
+        "C"
+      ]
+    },
+    {
+      "number": 77,
+      "text": "Le projet d'établissement hospitalier (PEH)",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A Est un outil de planification, de management participatif et de mobilisation de ressources"
+        },
+        {
+          "letter": "B",
+          "text": "Est un document de travail, de traçabilité et bilan des activités de l'hôpital"
+        },
+        {
+          "letter": "C",
+          "text": "Est un cadre de référence, et de plaidoyer"
+        },
+        {
+          "letter": "D",
+          "text": "Est un outil de planification, de gestion des conflits, et de transmission de l'information"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 78,
+      "text": "Le plan de soins est un outil qui permet de communiquer",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A) Les problèmes diagnostiqués chez le patient"
+        },
+        {
+          "letter": "B",
+          "text": "B) Les objectifs d'interventions infirmières"
+        },
+        {
+          "letter": "C",
+          "text": "C) La démarche de l'évaluation des soins"
+        },
+        {
+          "letter": "D",
+          "text": "D) Les modalités d'amélioration de la qualité des soins"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    },
+    {
+      "number": 79,
+      "text": "Quel est le moment idéal de prise de la chimio prophylaxie après un accident d'exposition au sang",
+      "options": [
+        {
+          "letter": "A",
+          "text": "5 minutes"
+        },
+        {
+          "letter": "B",
+          "text": "4 heures"
+        },
+        {
+          "letter": "C",
+          "text": "48 heures"
+        },
+        {
+          "letter": "D",
+          "text": "7 jours"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "B"
+      ]
+    },
+    {
+      "number": 80,
+      "text": "Les différents types de la douleur sont :",
+      "options": [
+        {
+          "letter": "A",
+          "text": "A) La douleur nociceptive"
+        },
+        {
+          "letter": "B",
+          "text": "B) La douleur neurogène"
+        },
+        {
+          "letter": "C",
+          "text": "C) La douleur psychogène"
+        },
+        {
+          "letter": "D",
+          "text": "D) La douleur mixte"
+        }
+      ],
+      "confidence": 1,
+      "needsReview": false,
+      "correctAnswers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ]
+}

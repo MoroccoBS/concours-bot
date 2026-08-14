@@ -407,20 +407,11 @@ def build_question(q: dict, styles: dict) -> KeepTogether:
     for opt in options:
         letter     = opt.get("letter", "?")
         opt_text   = opt.get("text", "")
-        is_correct = letter in correct
 
-        # Correct answers get a green tint; others get a warm cream card.
-        # The left coloured border is the main visual cue — no heavy box.
-        if is_correct:
-            bg     = SAGE_LT
-            l_bd   = SAGE
-            l_sty  = "opt_correct_letter"
-            t_sty  = "opt_correct_text"
-        else:
-            bg     = OPT_BG
-            l_bd   = OPT_BD
-            l_sty  = "opt_letter"
-            t_sty  = "opt_text"
+        bg     = OPT_BG
+        l_bd   = OPT_BD
+        l_sty  = "opt_letter"
+        t_sty  = "opt_text"
 
         row = RLTable(
             [[Paragraph(letter, styles[l_sty]),
@@ -567,16 +558,6 @@ def build_pdf(bank: dict, out_path: Path, styles: dict) -> int:
     )
     for q in questions:
         story.append(build_question(q, styles))
-
-    # ── Answer key section ─────────────────────────────────────────────────
-    answered = [q for q in questions if q.get("correctAnswers")]
-    if answered:
-        story.append(PageBreak())
-        story.append(Paragraph("Corrige -- Cle de reponses", styles["ak_title"]))
-        story.append(
-            HRFlowable(width="100%", thickness=0.75, color=TERRA, spaceAfter=14)
-        )
-        story.append(build_answer_key(answered, styles))
 
     # ── Extraction warnings ────────────────────────────────────────────────
     if warnings_list:

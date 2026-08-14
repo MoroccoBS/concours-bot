@@ -295,6 +295,7 @@ async function main() {
           "- Use needsReview=true when text is uncertain, options are incomplete,",
           "  numbering jumps, or image quality is poor.",
           "- Set examTitle, specialty, and year when clearly visible in the document.",
+          "- If the questions are not ordered, make sure they always start from 1 then 2 and so on, don't do the order on the pdf images.",
           `- Set sourceFile to ${JSON.stringify(pdfName)} for every exam entry.`,
         ].join("\n"),
       },
