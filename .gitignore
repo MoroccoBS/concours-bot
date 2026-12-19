@@ -3,3 +3,4 @@ node_modules/
 bun.lockb
 dist/
 data/question-progress.json
+data/concours-scores.json
